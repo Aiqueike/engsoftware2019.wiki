@@ -8,7 +8,7 @@ As capacidades de nosso sistema são:
 
 -Efetuar transações de pagamento, entre cliente e vendedor
 
--Acompanhar a disponibilidade de cada produto na loja(no perfil de cliente), e o prazo para a devolução do mesmo
+-Acompanhar a disponibilidade de cada produto na loja(no perfil de cliente), e o prazo para a entrega do mesmo
 
 As limitações do nosso sistema são:
 
@@ -16,7 +16,7 @@ As limitações do nosso sistema são:
 
 -Requer cadastro obrigatório do cliente para utilizar o sistema, e do vendedor para catalogar seus produtos
 
--Não conta com espaço físico, a loja é somente virtual
+-Não efetuamos a entrega, o cliente deve retirar o produto no local combinado com o vendedor
 
 
 
