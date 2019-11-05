@@ -1,8 +1,8 @@
-As capacidades de nosso sistema são: 
+As funcionalidades de nosso sistema possibilitar: 
 
--Criar um cadastro para o cliente, contendo informações pessoais gerais
+-Criar um cadastro do cliente, contendo informações pessoais gerais como CPF e RG.
 
--Criar um cadastro para o vendedor, onde ele vai poder catalogar seus produtos
+-Criar um cadastro do vendedor, onde ele vai poder catalogar seus produtos
 
 -Criar um cadastro para cada produto(no perfil de vendedor), contendo informações e especificações do produto
 
